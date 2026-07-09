@@ -1,0 +1,57 @@
+{
+  "name": "@accountmade/questionnaire-parser",
+  "version": "0.1.0",
+  "description": "Parse a SIG / CAIQ / VSA / VSAQ security questionnaire (xlsx, docx, pdf, csv) into structured JSON. Ingest + normalize + framework detection only — no answers, no auto-fill.",
+  "type": "module",
+  "license": "MIT",
+  "author": "AccountMade (https://accountmade.com)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/accountmade/questionnaire-parser.git"
+  },
+  "homepage": "https://github.com/accountmade/questionnaire-parser#readme",
+  "bugs": {
+    "url": "https://github.com/accountmade/questionnaire-parser/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "keywords": [
+    "security questionnaire",
+    "SIG",
+    "CAIQ",
+    "VSA",
+    "VSAQ",
+    "vendor security",
+    "parser",
+    "xlsx",
+    "docx"
+  ],
+  "bin": {
+    "qparse": "dist/cli.js"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "tsx --test test/*.test.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "mammoth": "^1.7.2",
+    "pdfjs-dist": "^4.7.76"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.5.0"
+  }
+}
