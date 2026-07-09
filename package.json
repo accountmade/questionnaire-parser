@@ -1,6 +1,6 @@
 {
   "name": "@accountmade/questionnaire-parser",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Parse a SIG / CAIQ / VSA / VSAQ security questionnaire (xlsx, docx, pdf, csv) into structured JSON. Ingest + normalize + framework detection only — no answers, no auto-fill.",
   "type": "module",
   "license": "MIT",
