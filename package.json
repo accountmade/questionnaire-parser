@@ -47,11 +47,11 @@
   "dependencies": {
     "exceljs": "^4.4.0",
     "mammoth": "^1.7.2",
-    "pdfjs-dist": "^4.7.76"
+    "pdfjs-dist": "^6.2.108"
   },
   "devDependencies": {
-    "@types/node": "^20.14.0",
+    "@types/node": "^26.2.0",
     "tsx": "^4.19.0",
-    "typescript": "^5.5.0"
+    "typescript": "^7.0.2"
   }
 }
